@@ -84,9 +84,25 @@ nav:
           - External Software Tools:
               - Pipelines: external-pipelines.md
               - Utilities:
+                  - ANTS: ants.md
                   - NORDIC Denoising: nordic.md
+              - Visualization:
+                  - Connectome Workbench: workbench.md
+                  - NIfTI Viewers: nifti_viewers.md
+                  - DICOM Viewers: dicom_viewers.md
           - CDNI Software Tools:
               - Pipelines: cdni-pipelines.md
+              - Analytics:
+                  - Cifti Connectivity Matrix: cifti-matrix.md
+                  - Seed Map Parcellation: seed-map.md
+                  - F Conn Regression: f-conn.md
+                  - Template Matching: template-matching.md
+                  - Precision Mapping: precision.md
+                  - BWAS: bwas.md
+              - Visualization:
+                  - Figure Maker: figure-maker.md
+                  - Skinny Plot: skinny-plot.md
+                  - Visualizing Connectivity Matrices: matrices.md
               - Utilities:
                   - cdniproc: cdniproc.md
                   - S3 Pipeline Wrappers: wrappers.md
@@ -97,26 +113,6 @@ nav:
                   - Error Query: error_query.md
                   - Analyzing Motion Regressors: motion-regressor.md
                   - ABCD-BIDS Processing Status: status.md
-  - Analysis and Visualization:
-      - CDNI Software Tools:
-          - Analytics:
-              - Cifti Connectivity Matrix: cifti-matrix.md
-              - Seed Map Parcellation: seed-map.md
-              - F Conn Regression: f-conn.md
-              - Template Matching: template-matching.md
-              - Precision Mapping: precision.md
-              - BWAS: bwas.md
-          - Visualization:
-              - Figure Maker: figure-maker.md
-              - Skinny Plot: skinny-plot.md
-              - Visualizing Connectivity Matrices: matrices.md
-      - External Software Tools:
-          - Visualization:
-              - Connectome Workbench: workbench.md
-              - NIfTI Viewers: nifti_viewers.md
-              - DICOM Viewers: dicom_viewers.md
-          - Utilities:
-              - ANTS: ants.md
   - Data Transfer:
       - Data Transfer: transfer.md
       - Globus: globus.md
