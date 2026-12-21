@@ -73,7 +73,6 @@ nav:
               - MRI Deidentification: deidentification.md
               - Respiration Rate Settings: resp-rate.md
               - PHI Quick Guide: phi-quick-guide.md
-              - ANTS: ants.md
               - Infant Preprocessing QA: infant-preproc.md
               - NHP Preprocessing: nhp.md
           - QC & Troubleshooting:
@@ -85,6 +84,7 @@ nav:
           - External Software Tools:
               - Pipelines: external-pipelines.md
               - Utilities:
+                  - ANTS: ants.md
                   - NORDIC Denoising: nordic.md
           - CDNI Software Tools:
               - Pipelines: cdni-pipelines.md
