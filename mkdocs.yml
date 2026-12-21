@@ -67,7 +67,7 @@ nav:
   - Data Processing:
       - Workflows:
           - Big Picture Workflow: processing-sop.md
-          - Which Workflow Do I Follow?:
+          - Which Processing Workflow Do I Follow?:
               - Overview: modality-index.md
               - Recommended Pipeline Combinations: pipelines.md
           - Data Preparation:
