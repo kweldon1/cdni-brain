@@ -1,4 +1,4 @@
-# Getting Started: MRI Data Workshop
+# Data Processing Workshop
 
 This guide follows the CDNI MRI Data Handling and Preprocessing Workshop curriculum. It is intended for new lab members who need to get up and running on MSI and begin processing neuroimaging data.
 

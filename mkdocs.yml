@@ -51,7 +51,6 @@ nav:
           - Recommended Software: software.md
           - Recommended UMN Courses: courses.md
           - Zenodo: zenodo.md
-          - PHI Quick Guide: phi-quick-guide.md
       - Contributors: contributions.md
       - References: references.md
   - A-Z Data Processing Guide:
@@ -72,6 +71,7 @@ nav:
           - MRI Deidentification: deidentification.md
           - NORDIC Denoising: nordic.md
           - Respiration Rate Settings: resp-rate.md
+          - PHI Quick Guide: phi-quick-guide.md
       - Preprocessing:
           - ANTS: ants.md
           - Infant Preprocessing QA: infant-preproc.md
