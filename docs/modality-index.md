@@ -4,7 +4,9 @@ Use this page to find the relevant documentation for your data type. The [Worksh
 
 A **workflow** is the full end-to-end process for a given data type — from raw data to analysis. A **pipeline** refers to a specific processing tool used within that workflow (e.g., fMRIPrep, XCP-D). For pipeline-specific flags, resource requirements, and example commands, see the [Pipelines](pipelines.md) page. All workflows begin with converting raw data to [BIDS](bids.md) format.
 
-## Functional Connectivity (non-infant)
+## Functional Connectivity
+
+### Non-Infant
 
 | Workflow Step | Resource |
 |---|---|
@@ -14,7 +16,26 @@ A **workflow** is the full end-to-end process for a given data type — from raw
 | Postprocessing | [XCP-D](xcpd.md) |
 | Analysis | [Template Matching](template-matching.md), [Precision Mapping](precision.md), [Connectivity Matrices](matrices.md) |
 
-## Local Activation (Task)
+### Infant
+
+| Workflow Step | Resource |
+|---|---|
+| DICOM → BIDS | [DICOM to BIDS Conversion](dcm2bids.md) |
+| Validate BIDS | [BIDS and BIDS Validation](bids.md) |
+| Segmentation | [BIBSnet](bibsnet.md), [Updating BIBSnet Workflow](bibsnet-testing.md) |
+| Preprocessing | [NiBabies](nibabies.md) |
+
+### NHP
+
+| Workflow Step | Resource |
+|---|---|
+| DICOM → BIDS | [DICOM to BIDS Conversion](dcm2bids.md) |
+| Preprocessing | [NHP Preprocessing](nhp.md) |
+| Processing | [NHP 10.5T Pipeline](nhp-pipeline.md) |
+
+## Task fMRI
+
+### Non-Infant
 
 | Workflow Step | Resource |
 |---|---|
@@ -25,29 +46,14 @@ A **workflow** is the full end-to-end process for a given data type — from raw
 
 ## DWI
 
+### Non-Infant
+
 | Workflow Step | Resource |
 |---|---|
 | DICOM → BIDS | [DICOM to BIDS Conversion](dcm2bids.md) |
 | Validate BIDS | [BIDS and BIDS Validation](bids.md) |
 | Preprocessing | QSIprep — documentation will be added in a future update |
 | Postprocessing | QSIRecon — documentation will be added in a future update |
-
-## Infant fMRI
-
-| Workflow Step | Resource |
-|---|---|
-| DICOM → BIDS | [DICOM to BIDS Conversion](dcm2bids.md) |
-| Validate BIDS | [BIDS and BIDS Validation](bids.md) |
-| Segmentation | [BIBSnet](bibsnet.md), [Testing BIBSnet](bibsnet-testing.md) |
-| Preprocessing | [NiBabies](nibabies.md) |
-
-## Non-Human Primate (NHP)
-
-| Workflow Step | Resource |
-|---|---|
-| DICOM → BIDS | [DICOM to BIDS Conversion](dcm2bids.md) |
-| Preprocessing | [NHP Preprocessing](nhp.md) |
-| Processing | [NHP 10.5T Pipeline](nhp-pipeline.md) |
 
 ## MRS
 
