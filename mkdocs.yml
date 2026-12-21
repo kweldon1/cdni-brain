@@ -86,7 +86,7 @@ nav:
               - Utilities:
                   - ANTS: ants.md
                   - NORDIC Denoising: nordic.md
-              - Visualization:
+              - MSI Modules:
                   - Connectome Workbench: workbench.md
                   - NIfTI Viewers: nifti_viewers.md
                   - DICOM Viewers: dicom_viewers.md
