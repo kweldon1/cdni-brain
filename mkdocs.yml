@@ -79,7 +79,7 @@ nav:
               - Infant Quality Assessment: infant-qa.md
               - BrainSwipes: brainswipes.md
               - Troubleshooting Pipelines: troubleshooting.md
-              - Testing BIBSnet: bibsnet-testing.md
+              - Updating BIBSnet Workflow: bibsnet-testing.md
       - Software:
           - External Software Tools:
               - Pipelines: external-pipelines.md
