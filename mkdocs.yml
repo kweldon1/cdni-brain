@@ -84,7 +84,6 @@ nav:
           - External Software Tools:
               - Pipelines: external-pipelines.md
               - Utilities:
-                  - ANTS: ants.md
                   - NORDIC Denoising: nordic.md
           - CDNI Software Tools:
               - Pipelines: cdni-pipelines.md
@@ -116,6 +115,8 @@ nav:
               - Connectome Workbench: workbench.md
               - NIfTI Viewers: nifti_viewers.md
               - DICOM Viewers: dicom_viewers.md
+          - Utilities:
+              - ANTS: ants.md
   - Data Transfer:
       - Data Transfer: transfer.md
       - Globus: globus.md
