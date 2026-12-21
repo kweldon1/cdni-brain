@@ -43,12 +43,10 @@ docs_dir: docs
 nav:
   - Overview:
       - Home: index.md
-      - About: about.md
       - Lab Tools:
           - Basecamp: basecamp.md
           - Slack: slack.md
           - Recorded Presentations: presentations.md
-      - CDNI Website: lab-websites.md
       - Recommended Resources:
           - Recommended Software: software.md
           - Recommended UMN Courses: courses.md
@@ -70,13 +68,14 @@ nav:
           - cdniproc: cdniproc.md
   - Data Processing:
       - Which Workflow Do I Follow?: modality-index.md
-      - Preprocessing:
+      - Data Preparation:
+          - MRI Deidentification: deidentification.md
           - NORDIC Denoising: nordic.md
+          - Respiration Rate Settings: resp-rate.md
+      - Preprocessing:
           - ANTS: ants.md
           - Infant Preprocessing QA: infant-preproc.md
-          - MRI De-Identification: deidentification.md
           - NHP Preprocessing: nhp.md
-          - Respiration Rate Settings: resp-rate.md
       - Processing:
           - Recommended Pipeline Combinations: pipelines.md
           - fMRIPrep: fmriprep.md

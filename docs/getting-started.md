@@ -107,7 +107,7 @@ Choose the right pipeline for your data.
 
 Prepare your data and run the main preprocessing pipeline.
 
-- [MRI De-Identification](deidentification.md) — defacing and PHI removal
+- [MRI Deidentification](deidentification.md) — defacing and PHI removal
 - [NORDIC Denoising](nordic.md) — running NORDIC on the command line and via `sbatch`
 - [Best Practices](processing-sop.md) — CDNI processing SOPs
 - [S3 Pipeline Wrappers](wrappers.md) — running pipelines against S3-stored data

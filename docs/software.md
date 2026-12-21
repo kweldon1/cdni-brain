@@ -4,7 +4,7 @@ The following software is recommended for CDNI lab members. UMN provides free or
 
 | Software | Description | Link |
 |---|---|---|
-| [Adobe Creative Cloud](https://it.umn.edu/services-technologies/resources/creative-cloud-related-products) | Design, video, and PDF tools | UMN IT |
+| [Adobe Acrobat](https://it.umn.edu/services-technologies/how-tos/adobe-acrobat-install-work-home-use-or) | PDF viewing, editing, and annotation | UMN IT |
 | [Globus Personal Connect](https://www.globus.org/globus-connect-personal) | File transfer to/from your local machine | globus.org |
 | [Box](https://it.umn.edu/services-technologies/box-secure-storage) | Secure cloud file storage | UMN IT |
 | [Microsoft Office](https://it.umn.edu/services-technologies/resources/office) | Word, Excel, PowerPoint, and more | UMN IT |

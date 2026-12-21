@@ -11,6 +11,11 @@ CDNI uses Slack for lab communication. Contact your PI or lab manager to be adde
 | `#help-acquisition` | Scanner acquisition questions |
 | `#general` | General lab announcements and discussion |
 
+## Slack Etiquette
+
+!!! note "Coming soon"
+    This section is under construction.
+
 ## Tips
 
 - When posting a processing error, include your run command and the relevant lines from your Slurm `.err` log.

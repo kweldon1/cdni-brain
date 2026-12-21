@@ -1,8 +1,8 @@
-# MRI De-Identification
+# MRI Deidentification
 
-## De-Identification of MRI Image Data 
+## Deidentification of MRI Image Data
 
-*Please note that de-identification policies can vary between studies and institutions. Be sure to check the specific IRB requirements for your study to ensure your data is thoroughly de-identified according to those standards.*
+*Please note that deidentification policies can vary between studies and institutions. Be sure to check the specific IRB requirements for your study to ensure your data is thoroughly deidentified according to those standards.*
 
 When working with identifiable or otherwise regulated data on MSI, use the storage location approved for that data classification and project. Sensitive or regulated data should not be stored in a standard personal home directory.
 
