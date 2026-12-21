@@ -66,10 +66,11 @@ nav:
           - BIDS and BIDS Validation: bids.md
   - Data Processing:
       - Workflows:
-          - Which Workflow Do I Follow?: modality-index.md
+          - Which Workflow Do I Follow?:
+              - Overview: modality-index.md
+              - Recommended Pipeline Combinations: pipelines.md
           - Data Preparation:
               - MRI Deidentification: deidentification.md
-              - NORDIC Denoising: nordic.md
               - Respiration Rate Settings: resp-rate.md
               - PHI Quick Guide: phi-quick-guide.md
               - ANTS: ants.md
@@ -81,9 +82,10 @@ nav:
               - Troubleshooting Pipelines: troubleshooting.md
               - Testing BIBSnet: bibsnet-testing.md
       - Software:
-          - Recommended Pipeline Combinations: pipelines.md
           - External Software Tools:
               - Pipelines: external-pipelines.md
+              - Utilities:
+                  - NORDIC Denoising: nordic.md
           - CDNI Software Tools:
               - Pipelines: cdni-pipelines.md
               - Utilities:
