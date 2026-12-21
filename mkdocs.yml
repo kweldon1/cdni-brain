@@ -84,9 +84,9 @@ nav:
           - External Software Tools:
               - Pipelines: external-pipelines.md
               - Utilities:
-                  - ANTS: ants.md
                   - NORDIC Denoising: nordic.md
               - MSI Modules:
+                  - ANTS: ants.md
                   - Connectome Workbench: workbench.md
                   - NIfTI Viewers: nifti_viewers.md
                   - DICOM Viewers: dicom_viewers.md
